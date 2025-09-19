@@ -1,0 +1,23 @@
+[project]
+name = "enterprise-grade-repo"
+version = "0.1.0"
+description = "An enterprise-grade Python repository"
+authors = [
+    {name = "Jules the Pirate"}
+]
+license = {text = "Apache-2.0"}
+readme = "README.md"
+requires-python = "^3.9"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "enterprise_grade_repo", from = "src"}]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+flake8 = "^7.3.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
